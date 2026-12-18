@@ -1,0 +1,53 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "https://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="https://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<title>TestNG Report</title>
+<style type="text/css">table {margin-bottom:10px;border-collapse:collapse;empty-cells:show}th,td {border:1px solid #009;padding:.25em .5em}th {vertical-align:bottom}td {vertical-align:top}table a {font-weight:bold}.stripe td {background-color: #E6EBF9}.num {text-align:right}.passedodd td {background-color: #3F3}.passedeven td {background-color: #0A0}.skippedodd td {background-color: #DDD}.skippedeven td {background-color: #CCC}.failedodd td,.attn {background-color: #F33}.failedeven td,.stripe .attn {background-color: #D00}.stacktrace {white-space:pre;font-family:monospace}.totop {font-size:85%;text-align:center;border-bottom:2px solid #000}.invisible {display:none}</style>
+</head>
+<body>
+<table>
+<tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">Test</a></td><td class="num">9</td><td class="num">0</td><td class="num">0</td><td class="num attn">2</td><td class="num">501,517</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.crowdfunding.tests.CampaignCreationTest</td><td><a href="#m0">verifyCampaignCreationModule</a></td><td rowspan="1">1797585666887</td><td rowspan="1">1692</td></tr><tr class="failedodd"><td rowspan="1">com.crowdfunding.tests.CampaignImageTest</td><td><a href="#m1">verifyCampaignBannerImagesRendered</a></td><td rowspan="1">1797585792763</td><td rowspan="1">15994</td></tr><tr><th colspan="4">Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.crowdfunding.tests.AdminApprovalTest</td><td><a href="#m2">verifyAdminCampaignApprovalModule</a></td><td rowspan="1">1797585698439</td><td rowspan="1">10284</td></tr><tr class="passedodd"><td rowspan="1">com.crowdfunding.tests.AdminLoginTest</td><td><a href="#m3">verifyAdminLoginModule</a></td><td rowspan="1">1797585634026</td><td rowspan="1">8741</td></tr><tr class="passedeven"><td rowspan="1">com.crowdfunding.tests.CampaignEndToEndTest</td><td><a href="#m4">completeCampaignFlow</a></td><td rowspan="1">1797585528867</td><td rowspan="1">26628</td></tr><tr class="passedodd"><td rowspan="1">com.crowdfunding.tests.CampaignListTest</td><td><a href="#m5">verifyCampaignDiscoveryModule</a></td><td rowspan="1">1797585361547</td><td rowspan="1">14303</td></tr><tr class="passedeven"><td rowspan="1">com.crowdfunding.tests.DashboardTest</td><td><a href="#m6">verifyUserDashboardModule</a></td><td rowspan="1">1797585762650</td><td rowspan="1">8163</td></tr><tr class="passedodd"><td rowspan="1">com.crowdfunding.tests.DonationTest</td><td><a href="#m7">verifyDonationFormModule</a></td><td rowspan="1">1797585574670</td><td rowspan="1">21607</td></tr><tr class="passedeven"><td rowspan="1">com.crowdfunding.tests.HomePageTest</td><td><a href="#m8">verifyHomePageAndLoginUI</a></td><td rowspan="1">1797585343741</td><td rowspan="1">998</td></tr><tr class="passedodd"><td rowspan="1">com.crowdfunding.tests.LoginValidationTest</td><td><a href="#m9">verifyLoginValidationModule</a></td><td rowspan="1">1797585495880</td><td rowspan="1">2160</td></tr><tr class="passedeven"><td rowspan="1">com.crowdfunding.tests.QueryDetailsTest</td><td><a href="#m10">verifyQueryFormModule</a></td><td rowspan="1">1797585420853</td><td rowspan="1">32106</td></tr></tbody>
+</table>
+<h2>Test</h2><h3 id="m0">com.crowdfunding.tests.CampaignCreationTest#verifyCampaignCreationModule</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.59)
+Build info: version: &apos;4.55.0&apos;, revision: &apos;a6f212a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.9&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c18a61a54a34ab620d1bcc4ce04b523b, findElement {using=id, value=mailid}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54117}, goog:processID: 6468, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54117/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c18a61a54a34ab620d1bcc4ce04b523b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:67)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:496)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:490)
+	at com.crowdfunding.tests.CampaignCreationTest.verifyCampaignCreationModule(CampaignCreationTest.java:17)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 25 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.crowdfunding.tests.CampaignImageTest#verifyCampaignBannerImagesRendered</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: BUG-003: Campaign cards do not render banner images (expected .campaign-card img) expected [true] but found [false]
+	at com.crowdfunding.tests.CampaignImageTest.verifyCampaignBannerImagesRendered(CampaignImageTest.java:30)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.crowdfunding.tests.AdminApprovalTest#verifyAdminCampaignApprovalModule</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.crowdfunding.tests.AdminLoginTest#verifyAdminLoginModule</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.crowdfunding.tests.CampaignEndToEndTest#completeCampaignFlow</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.crowdfunding.tests.CampaignListTest#verifyCampaignDiscoveryModule</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.crowdfunding.tests.DashboardTest#verifyUserDashboardModule</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.crowdfunding.tests.DonationTest#verifyDonationFormModule</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.crowdfunding.tests.HomePageTest#verifyHomePageAndLoginUI</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.crowdfunding.tests.LoginValidationTest#verifyLoginValidationModule</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.crowdfunding.tests.QueryDetailsTest#verifyQueryFormModule</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
+</html>

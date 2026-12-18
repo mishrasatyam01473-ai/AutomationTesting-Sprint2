@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="11" passed="9" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-18T14:45:12 IST" name="Suite" finished-at="2026-12-18T14:53:33 IST" duration-ms="501517">
+    <groups>
+    </groups>
+    <test started-at="2026-12-18T14:45:12 IST" name="Test" finished-at="2026-12-18T14:53:33 IST" duration-ms="501517">
+      <class name="com.crowdfunding.tests.DonationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.crowdfunding.tests.DonationTest@327514f]" started-at="2026-12-18T14:49:23 IST" name="setup" finished-at="2026-12-18T14:49:34 IST" duration-ms="10842" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyDonationFormModule()[pri:0, instance:com.crowdfunding.tests.DonationTest@327514f]" started-at="2026-12-18T14:49:34 IST" name="verifyDonationFormModule" finished-at="2026-12-18T14:49:56 IST" duration-ms="21607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDonationFormModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crowdfunding.tests.DonationTest@327514f]" started-at="2026-12-18T14:49:57 IST" name="tearDown" finished-at="2026-12-18T14:50:19 IST" duration-ms="22448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crowdfunding.tests.DonationTest -->
+      <class name="com.crowdfunding.tests.HomePageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.crowdfunding.tests.HomePageTest@692f203f]" started-at="2026-12-18T14:45:12 IST" name="setup" finished-at="2026-12-18T14:45:43 IST" duration-ms="30952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyHomePageAndLoginUI()[pri:0, instance:com.crowdfunding.tests.HomePageTest@692f203f]" started-at="2026-12-18T14:45:43 IST" name="verifyHomePageAndLoginUI" finished-at="2026-12-18T14:45:44 IST" duration-ms="998" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageAndLoginUI -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crowdfunding.tests.HomePageTest@692f203f]" started-at="2026-12-18T14:45:44 IST" name="tearDown" finished-at="2026-12-18T14:45:49 IST" duration-ms="4857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crowdfunding.tests.HomePageTest -->
+      <class name="com.crowdfunding.tests.AdminLoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.crowdfunding.tests.AdminLoginTest@5b12b668]" started-at="2026-12-18T14:50:19 IST" name="setup" finished-at="2026-12-18T14:50:34 IST" duration-ms="14384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAdminLoginModule()[pri:0, instance:com.crowdfunding.tests.AdminLoginTest@5b12b668]" started-at="2026-12-18T14:50:34 IST" name="verifyAdminLoginModule" finished-at="2026-12-18T14:50:42 IST" duration-ms="8741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAdminLoginModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crowdfunding.tests.AdminLoginTest@5b12b668]" started-at="2026-12-18T14:50:43 IST" name="tearDown" finished-at="2026-12-18T14:50:47 IST" duration-ms="4785" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crowdfunding.tests.AdminLoginTest -->
+      <class name="com.crowdfunding.tests.LoginValidationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.crowdfunding.tests.LoginValidationTest@2d1ef81a]" started-at="2026-12-18T14:47:47 IST" name="setup" finished-at="2026-12-18T14:48:15 IST" duration-ms="27970" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLoginValidationModule()[pri:0, instance:com.crowdfunding.tests.LoginValidationTest@2d1ef81a]" started-at="2026-12-18T14:48:15 IST" name="verifyLoginValidationModule" finished-at="2026-12-18T14:48:18 IST" duration-ms="2160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginValidationModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crowdfunding.tests.LoginValidationTest@2d1ef81a]" started-at="2026-12-18T14:48:18 IST" name="tearDown" finished-at="2026-12-18T14:48:28 IST" duration-ms="10080" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crowdfunding.tests.LoginValidationTest -->
+      <class name="com.crowdfunding.tests.CampaignCreationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.crowdfunding.tests.CampaignCreationTest@1165b38]" started-at="2026-12-18T14:50:47 IST" name="setup" finished-at="2026-12-18T14:51:06 IST" duration-ms="18705" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCampaignCreationModule()[pri:0, instance:com.crowdfunding.tests.CampaignCreationTest@1165b38]" started-at="2026-12-18T14:51:06 IST" name="verifyCampaignCreationModule" finished-at="2026-12-18T14:51:08 IST" duration-ms="1692" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchWindowException">
+            <message>
+              <![CDATA[no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.59)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c18a61a54a34ab620d1bcc4ce04b523b, findElement {using=id, value=mailid}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54117}, goog:processID: 6468, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54117/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c18a61a54a34ab620d1bcc4ce04b523b]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=159.0.8154.59)
+Build info: version: '4.55.0', revision: 'a6f212a'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c18a61a54a34ab620d1bcc4ce04b523b, findElement {using=id, value=mailid}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.59, chrome: {chromedriverVersion: 159.0.8154.112 (320e043c271..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54117}, goog:processID: 6468, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54117/devtoo..., se:cdpVersion: 159.0.8154.59, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c18a61a54a34ab620d1bcc4ce04b523b
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:137)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:48)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:253)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:743)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:67)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:496)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:490)
+at com.crowdfunding.tests.CampaignCreationTest.verifyCampaignCreationModule(CampaignCreationTest.java:17)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCampaignCreationModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crowdfunding.tests.CampaignCreationTest@1165b38]" started-at="2026-12-18T14:51:09 IST" name="tearDown" finished-at="2026-12-18T14:51:23 IST" duration-ms="14212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crowdfunding.tests.CampaignCreationTest -->
+      <class name="com.crowdfunding.tests.CampaignImageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.crowdfunding.tests.CampaignImageTest@3b69e7d1]" started-at="2026-12-18T14:53:00 IST" name="setup" finished-at="2026-12-18T14:53:12 IST" duration-ms="12206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCampaignBannerImagesRendered()[pri:0, instance:com.crowdfunding.tests.CampaignImageTest@3b69e7d1]" started-at="2026-12-18T14:53:12 IST" name="verifyCampaignBannerImagesRendered" finished-at="2026-12-18T14:53:28 IST" duration-ms="15994" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[BUG-003: Campaign cards do not render banner images (expected .campaign-card img) expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: BUG-003: Campaign cards do not render banner images (expected .campaign-card img) expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.crowdfunding.tests.CampaignImageTest.verifyCampaignBannerImagesRendered(CampaignImageTest.java:30)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCampaignBannerImagesRendered -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crowdfunding.tests.CampaignImageTest@3b69e7d1]" started-at="2026-12-18T14:53:28 IST" name="tearDown" finished-at="2026-12-18T14:53:33 IST" duration-ms="5076" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crowdfunding.tests.CampaignImageTest -->
+      <class name="com.crowdfunding.tests.CampaignListTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.crowdfunding.tests.CampaignListTest@6025e1b6]" started-at="2026-12-18T14:45:49 IST" name="setup" finished-at="2026-12-18T14:46:01 IST" duration-ms="11830" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyCampaignDiscoveryModule()[pri:0, instance:com.crowdfunding.tests.CampaignListTest@6025e1b6]" started-at="2026-12-18T14:46:01 IST" name="verifyCampaignDiscoveryModule" finished-at="2026-12-18T14:46:15 IST" duration-ms="14303" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCampaignDiscoveryModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crowdfunding.tests.CampaignListTest@6025e1b6]" started-at="2026-12-18T14:46:15 IST" name="tearDown" finished-at="2026-12-18T14:46:39 IST" duration-ms="23844" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crowdfunding.tests.CampaignListTest -->
+      <class name="com.crowdfunding.tests.DashboardTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.crowdfunding.tests.DashboardTest@7586beff]" started-at="2026-12-18T14:52:23 IST" name="setup" finished-at="2026-12-18T14:52:42 IST" duration-ms="18908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyUserDashboardModule()[pri:0, instance:com.crowdfunding.tests.DashboardTest@7586beff]" started-at="2026-12-18T14:52:42 IST" name="verifyUserDashboardModule" finished-at="2026-12-18T14:52:50 IST" duration-ms="8163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserDashboardModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crowdfunding.tests.DashboardTest@7586beff]" started-at="2026-12-18T14:52:50 IST" name="tearDown" finished-at="2026-12-18T14:53:00 IST" duration-ms="9719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crowdfunding.tests.DashboardTest -->
+      <class name="com.crowdfunding.tests.CampaignEndToEndTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.crowdfunding.tests.CampaignEndToEndTest@4c402120]" started-at="2026-12-18T14:48:28 IST" name="setup" finished-at="2026-12-18T14:48:48 IST" duration-ms="20554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="completeCampaignFlow()[pri:0, instance:com.crowdfunding.tests.CampaignEndToEndTest@4c402120]" started-at="2026-12-18T14:48:48 IST" name="completeCampaignFlow" finished-at="2026-12-18T14:49:15 IST" duration-ms="26628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeCampaignFlow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crowdfunding.tests.CampaignEndToEndTest@4c402120]" started-at="2026-12-18T14:49:15 IST" name="tearDown" finished-at="2026-12-18T14:49:23 IST" duration-ms="8258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crowdfunding.tests.CampaignEndToEndTest -->
+      <class name="com.crowdfunding.tests.AdminApprovalTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.crowdfunding.tests.AdminApprovalTest@4c12331b]" started-at="2026-12-18T14:51:23 IST" name="setup" finished-at="2026-12-18T14:51:38 IST" duration-ms="14868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyAdminCampaignApprovalModule()[pri:0, instance:com.crowdfunding.tests.AdminApprovalTest@4c12331b]" started-at="2026-12-18T14:51:38 IST" name="verifyAdminCampaignApprovalModule" finished-at="2026-12-18T14:51:48 IST" duration-ms="10284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAdminCampaignApprovalModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crowdfunding.tests.AdminApprovalTest@4c12331b]" started-at="2026-12-18T14:51:48 IST" name="tearDown" finished-at="2026-12-18T14:52:23 IST" duration-ms="34854" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crowdfunding.tests.AdminApprovalTest -->
+      <class name="com.crowdfunding.tests.QueryDetailsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.crowdfunding.tests.QueryDetailsTest@22ff4249]" started-at="2026-12-18T14:46:39 IST" name="setup" finished-at="2026-12-18T14:47:00 IST" duration-ms="21093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyQueryFormModule()[pri:0, instance:com.crowdfunding.tests.QueryDetailsTest@22ff4249]" started-at="2026-12-18T14:47:00 IST" name="verifyQueryFormModule" finished-at="2026-12-18T14:47:32 IST" duration-ms="32106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyQueryFormModule -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.crowdfunding.tests.QueryDetailsTest@22ff4249]" started-at="2026-12-18T14:47:33 IST" name="tearDown" finished-at="2026-12-18T14:47:47 IST" duration-ms="14365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.crowdfunding.tests.QueryDetailsTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

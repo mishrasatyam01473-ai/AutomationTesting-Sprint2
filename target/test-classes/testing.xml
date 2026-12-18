@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+            <class name="com.crowdfunding.tests.HomePageTest"/>
+            <class name="com.crowdfunding.tests.CampaignListTest"/>
+            <class name="com.crowdfunding.tests.QueryDetailsTest"/>
+            <class name="com.crowdfunding.tests.LoginValidationTest"/>
+            <class name="com.crowdfunding.tests.CampaignEndToEndTest"/>
+            <class name="com.crowdfunding.tests.DonationTest"/>
+            <class name="com.crowdfunding.tests.AdminLoginTest"/>
+            <class name="com.crowdfunding.tests.CampaignCreationTest"/>
+            <class name="com.crowdfunding.tests.AdminApprovalTest"/>
+            <class name="com.crowdfunding.tests.DashboardTest"/>
+            <class name="com.crowdfunding.tests.CampaignListTest"/>
+            <class name="com.crowdfunding.tests.CampaignImageTest"/>
+    </classes>
+  </test>
+</suite>
